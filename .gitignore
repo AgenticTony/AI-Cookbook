@@ -1,0 +1,18 @@
+# Dependencies
+__pycache__/
+*.pyc
+node_modules/
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
