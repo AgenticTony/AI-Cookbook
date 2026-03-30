@@ -1,24 +1,35 @@
-# Claude Code Project Configuration
+# AI-Cookbook — Claude Code Configuration
 
-This project uses AI-Cookbook skills to provide Claude Code with AI engineering expertise.
+> Production-ready AI engineering knowledge for Claude Code.
+> See @README.md for full documentation.
 
-## How to Use These Skills
+## How This Works
 
-The skill files in this directory are automatically loaded by Claude Code when working in this project. They provide:
+This repo contains Claude Code skills and rules that give you expert-level AI engineering expertise. Claude Code will automatically discover and use them.
 
-1. **AI engineering patterns** — RAG, agents, LLM integration, prompt engineering
-2. **Slash commands** — Quick workflows for common AI tasks (`/ai-architect`)
-3. **Best practices** — Production-grade patterns, anti-patterns, and checklists
+## Skills (available via /command or auto-loaded when relevant)
 
-## Project Context
+- `/ai-architect` — Design a full AI system architecture from a description
+- `/rag-setup` — Design a complete RAG pipeline with implementation code
+- `/agent-design` — Design a multi-agent system with tools, memory, and guardrails
+- `/prompt-review` — Analyze and improve a prompt with scoring
 
-This is the AI-Cookbook repository — a collection of production-ready skill files for Claude Code focused on AI/LLM application development.
+## Project Conventions
 
-## Coding Standards
-
-- All code examples should be production-ready (error handling, type hints, logging)
+- All code examples must be production-ready (error handling, type hints, logging)
 - Prefer Python (FastAPI) for AI service examples
 - Prefer C# / .NET for enterprise AI examples
 - Always include cost implications in architectural decisions
 - Always include evaluation strategies
 - Security-first: never expose API keys, always sanitize inputs/outputs
+- Keep CLAUDE.md files under 200 lines — use rules/ for detailed guidance
+
+## Knowledge Files
+
+Reference these files when working on relevant tasks:
+
+- @docs/AI-ENGINEER.md — Core AI engineering patterns (LLM integration, API design, cost, stacks)
+- @docs/RAG-ARCHITECT.md — RAG pipeline expertise (chunking, embeddings, vector stores, hybrid search)
+- @docs/AGENT-BUILDER.md — Multi-agent systems (architectures, tools, memory, guardrails)
+- @docs/PROMPT-ENGINEER.md — Prompt engineering (patterns, few-shot, system prompts, injection defense)
+- @docs/AI-SAFETY.md — Security (PII, sanitization, guardrails, responsible AI)
