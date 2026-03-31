@@ -1,0 +1,35 @@
+{
+  "name": "ai-cookbook",
+  "version": "1.0.0",
+  "description": "Production-ready skills and rules for Claude Code — Expert AI engineering knowledge that loads automatically",
+  "bin": {
+    "ai-cookbook": "./cli.mjs"
+  },
+  "files": [
+    ".claude/",
+    "docs/",
+    "templates/",
+    "cli.mjs",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "ai",
+    "anthropic",
+    "skills",
+    "rules",
+    "llm",
+    "rag",
+    "agents",
+    "cookbook"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgenticTony/AI-Cookbook.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
