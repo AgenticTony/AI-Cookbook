@@ -1,7 +1,6 @@
 ---
 name: api-design
-description: Design a production-ready AI API from scratch. Use when building, designing, or planning an API for an AI/LLM service.
-invocation: user
+description: Designs production-ready AI APIs from scratch. Use when building, designing, or planning REST APIs, endpoints, or services for AI/LLM applications, chat services, or generation pipelines.
 ---
 
 # AI API Designer

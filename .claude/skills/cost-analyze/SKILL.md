@@ -1,7 +1,6 @@
 ---
 name: cost-analyze
-description: Analyze LLM costs and suggest optimizations. Use when concerned about AI spending, token usage, or wanting to reduce costs.
-invocation: user
+description: Analyzes LLM costs and suggests optimizations. Use when concerned about AI spending, token usage, API costs, wanting to reduce costs, or optimizing model selection for budget.
 ---
 
 # AI Cost Analyzer

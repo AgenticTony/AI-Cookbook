@@ -1,7 +1,6 @@
 ---
 name: agent-design
-description: Design a multi-agent AI system with tools, memory, guardrails, and orchestration. Use when building AI agents, tool-using systems, or multi-agent workflows.
-invocation: user
+description: Designs multi-agent AI systems with tools, memory, guardrails, and orchestration. Use when building AI agents, tool-using systems, multi-agent workflows, autonomous systems, or agentic architectures.
 ---
 
 # AI Agent System Designer

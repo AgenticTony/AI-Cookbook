@@ -1,7 +1,6 @@
 ---
 name: rag-setup
-description: Design and implement a complete RAG pipeline. Use when building retrieval-augmented generation systems, document Q&A, or knowledge base search.
-invocation: user
+description: Designs and implements a complete RAG pipeline. Use when building retrieval-augmented generation systems, document Q&A, knowledge base search, vector search, or semantic search applications.
 ---
 
 # RAG Pipeline Architect

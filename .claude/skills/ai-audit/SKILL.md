@@ -1,7 +1,6 @@
 ---
 name: ai-audit
-description: Audit an existing AI project for anti-patterns, security holes, cost waste, and missing best practices. Use when reviewing, auditing, or improving an AI codebase.
-invocation: user
+description: Audits existing AI projects for anti-patterns, security holes, cost waste, and missing best practices. Use when reviewing, auditing, improving, or assessing AI codebases, LLM integrations, or ML pipelines.
 ---
 
 # AI Project Auditor

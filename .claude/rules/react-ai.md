@@ -9,27 +9,33 @@ paths:
 When building AI-powered user interfaces with React/Next.js:
 
 ## AI Chat UI Patterns
-- Use `useChat()` from Vercel AI SDK for chat interfaces
+- Use `useChat()` from Vercel AI SDK v6 for chat interfaces
 - Use `useCompletion()` for text generation (not chat)
 - Always show loading states during streaming
 - Handle stream errors gracefully (show retry button, not crash)
 - Auto-scroll to bottom on new messages
 - Show typing indicator while streaming
 
-## Streaming Implementation
+## Streaming Implementation (AI SDK v6)
 ```tsx
-// Next.js App Router + Vercel AI SDK
-import { useChat } from 'ai/react'
+// Next.js App Router + Vercel AI SDK v6
+import { useChat } from '@ai-sdk/react'
 
 export function Chat() {
-  const { messages, input, handleInputChange, handleSubmit, isLoading } = useChat()
+  const { messages, input, sendMessage, status, setInput } = useChat({
+    api: '/api/chat',
+    transport: { type: 'default' }
+  })
+
+  const isLoading = status === 'streaming' || status === 'submitted'
+
   return (
     <div>
       {messages.map(m => (
         <div key={m.id}>{m.role === 'user' ? 'You: ' : 'AI: '}{m.content}</div>
       ))}
-      <form onSubmit={handleSubmit}>
-        <input value={input} onChange={handleInputChange} disabled={isLoading} />
+      <form onSubmit={(e) => { e.preventDefault(); sendMessage({ text: input }) }}>
+        <input value={input} onChange={e => setInput(e.target.value)} disabled={isLoading} />
       </form>
     </div>
   )

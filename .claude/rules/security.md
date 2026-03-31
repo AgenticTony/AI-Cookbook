@@ -1,3 +1,8 @@
+---
+paths:
+  - "**/*"
+---
+
 # AI Security Rules
 
 These rules apply to ALL files in the project:

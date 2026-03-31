@@ -1,7 +1,6 @@
 ---
 name: ai-architect
-description: Generate a full AI system architecture from a project description. Use when the user asks to design, architect, or plan an AI system, LLM-powered application, or AI service.
-invocation: user
+description: Generates a full AI system architecture from a project description. Use when designing, architecting, or planning AI systems, LLM-powered applications, AI services, or intelligent features.
 ---
 
 # AI System Architecture Generator

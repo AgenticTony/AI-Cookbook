@@ -1,0 +1,18 @@
+# Core
+streamlit>=1.40.0
+
+# LangChain
+langchain>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-voyageai>=0.1.0
+
+# Vector Store
+chromadb>=0.6.0
+
+# Document Loaders
+pypdf>=5.0.0
+
+# Environment
+python-dotenv>=1.0.0

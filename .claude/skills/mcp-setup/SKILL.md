@@ -1,7 +1,6 @@
 ---
 name: mcp-setup
-description: Set up Model Context Protocol (MCP) integrations. Use when building MCP servers, connecting tools, or integrating external data sources with AI.
-invocation: user
+description: Sets up Model Context Protocol (MCP) integrations. Use when building MCP servers, connecting tools to AI clients, integrating external data sources, or configuring Claude Desktop or Claude Code with custom tools.
 ---
 
 # MCP Integration Architect

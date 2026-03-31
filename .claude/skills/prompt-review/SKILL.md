@@ -1,7 +1,6 @@
 ---
 name: prompt-review
-description: Analyze and improve prompts for reliability, clarity, and cost efficiency. Use when the user asks to review, improve, optimize, or debug a prompt.
-invocation: user
+description: Analyzes and improves prompts for reliability, clarity, and cost efficiency. Use when reviewing, improving, optimizing, debugging, or scoring prompts, system prompts, or LLM instructions.
 ---
 
 # Prompt Analysis & Improvement
